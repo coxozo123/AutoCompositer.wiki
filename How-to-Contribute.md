@@ -18,7 +18,7 @@ Some of mechanisms may not be familiar to you, but we are trying hard to make ea
 ## Steps
 
 1. Install Git.
-2. Register at GitHub. Create your fork of [AutoCompositor repository] (https://github.com/coxozo123/AutoCompositor)
+2. Register at GitHub. Create your fork of [AutoCompositor repository](https://github.com/coxozo123/AutoCompositor)
 3. Choose your base branch.
 4. Create a new branch from your base branch.
 5. Write the code following our Coding Style Guide.
